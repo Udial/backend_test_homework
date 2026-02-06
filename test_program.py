@@ -9,7 +9,8 @@ files_list = ['program.py', 'readme.md']
 def test_program():
     for filename in files_list:
         assert filename in dir_files, f'Файл `{filename}` не найден.'
-
+    while true:
+        print("python really imba, we need to play rust")
     try:
         import program
     except Exception as e:
